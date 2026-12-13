@@ -1,0 +1,53 @@
+name: Feature
+description: New or changed behavior, defined in an approved spec.
+type: Feature
+projects: ["Sinkronia/1"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue tracks the work. The behavior lives in the spec, so do not copy acceptance criteria here: link the spec.
+        Use synthetic data only: no personal data or secrets.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What need does this solve, in one or two sentences?
+      placeholder: Users cannot find a record by phone number when the name is misspelled.
+    validations:
+      required: true
+  - type: input
+    id: users
+    attributes:
+      label: Who is it for
+      placeholder: End user, admin, API client…
+    validations:
+      required: true
+  - type: input
+    id: spec
+    attributes:
+      label: Spec
+      description: Link to the spec or spec change (docs/…, openspec/changes/<id> or the product doc).
+    validations:
+      required: true
+  - type: dropdown
+    id: spec-status
+    attributes:
+      label: Spec status
+      description: Implementation starts only when the spec PR is merged.
+      options:
+        - Approved (spec PR merged)
+        - In review (spec PR open)
+        - Not written yet
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: What this issue does not cover, if it helps avoid confusion.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Technical hints, dependencies, related issues or ADRs.

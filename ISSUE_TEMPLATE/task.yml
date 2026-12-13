@@ -1,0 +1,32 @@
+name: Task
+description: Technical work with no behavior change (refactor, config, CI, docs).
+type: Task
+projects: ["Sinkronia/1"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What and why
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      placeholder: |
+        - [ ] …
+        - [ ] …
+    validations:
+      required: true
+  - type: input
+    id: related
+    attributes:
+      label: Related
+      placeholder: Issues, ADRs or handbook pages
+  - type: checkboxes
+    id: no-behavior-change
+    attributes:
+      label: Scope
+      options:
+        - label: This changes no behavior described in a spec (otherwise, open a Feature).
+          required: true
