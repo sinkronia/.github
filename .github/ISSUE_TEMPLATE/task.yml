@@ -1,7 +1,6 @@
 name: Task
 description: Technical work with no behavior change (refactor, config, CI, docs).
 type: Task
-projects: ["Sinkronia/1"]
 body:
   - type: textarea
     id: what

@@ -1,7 +1,6 @@
 name: Bug
 description: Something does not behave as the spec says.
 type: Bug
-projects: ["Sinkronia/1"]
 body:
   - type: markdown
     attributes:

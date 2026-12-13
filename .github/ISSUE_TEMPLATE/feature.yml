@@ -1,7 +1,6 @@
 name: Feature
 description: New or changed behavior, defined in an approved spec.
 type: Feature
-projects: ["Sinkronia/1"]
 body:
   - type: markdown
     attributes:
